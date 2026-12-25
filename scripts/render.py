@@ -59,3 +59,4 @@ def render(project, out, cues):
         for i in range(len(cues)):
             (out / f"scene-{i+1:02}.svg").write_text(draw(i, 0.5), encoding="utf8")
         command = [
+            "ffmpeg", "-v", "error", "-f", "image2pipe", "-framerate", "30",
