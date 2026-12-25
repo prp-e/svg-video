@@ -103,3 +103,4 @@ Keep captions inside the safe area and wrap long lines by measured width in your
 | voice.wav | Ganji performance with cue pauses |
 | timeline.json | Measured cue boundaries in seconds |
 | captions.srt | UTF-8 subtitles matching the visible text |
+| cover.svg and cover.jpg | Editable and shareable portrait cover |
