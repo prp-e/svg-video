@@ -6,3 +6,5 @@ import os
 import subprocess
 import wave
 from pathlib import Path
+
+from piper_tts import PiperVoice
