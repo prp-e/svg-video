@@ -51,3 +51,4 @@ def render(project, out, cues):
         def draw(i, progress, cover=False):
             svg = page.evaluate("args => draw(...args)", [cues[i], progress, cover])
             page.evaluate("svg => { document.body.innerHTML = svg; return document.fonts.ready.then(()=>true) }", svg)
+            return svg
