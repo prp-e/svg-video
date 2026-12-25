@@ -31,3 +31,4 @@ Use local Ganji for narration unless the user supplies recorded audio or request
 If Ganji is unavailable, complete independent work and identify the missing dependency without substituting a voice.
 Measure synthesized speech and revise the wording or pauses to meet the requested duration without speeding up the recording.
 Author original SVG geometry for every scene and animate the mechanism being explained.
+Use the renderer in scripts/render.py with a custom project containing film.json and art.js.
