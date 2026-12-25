@@ -27,3 +27,4 @@ def narrate(model, cues, out):
         track.setparams((1, 2, rate, 0, "NONE", "NONE"))
         for index, cue in enumerate(cues, 1):
             cue["start"] = track.tell() / rate
+            for chunk in voice.synthesize(cue.get("spoken", cue["text"])):
