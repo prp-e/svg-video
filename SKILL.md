@@ -4,3 +4,5 @@ description: Create or revise animated SVG explainers and social reels with user
 ---
 
 # SVG Video
+
+## Agree on a visual direction
