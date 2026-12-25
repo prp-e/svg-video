@@ -78,3 +78,6 @@ def render(project, out, cues):
             raise RuntimeError("FFmpeg failed")
         browser.close()
     subprocess.run(["ffmpeg", "-v", "error", "-xerror", "-i", str(out / "reel.mp4"), "-f", "null", "-"], check=True)
+
+
+if __name__ == "__main__":
