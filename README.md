@@ -119,3 +119,5 @@ Disclose synthetic narration when sharing the result.
 - For a duration mismatch, shorten or expand the script and rerender using the measured timeline.
 - For an incorrect vowel, compare two speech inputs for the affected line while keeping the display text unchanged.
 - For a silent or damaged export, inspect both streams with FFprobe and run the decode check below.
+
+```sh
