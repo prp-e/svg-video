@@ -10,3 +10,4 @@ Copy the repository into your skills directory and start a fresh session.
 
 ```sh
 mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
+git clone https://github.com/prp-e/svg-video.git "${CODEX_HOME:-$HOME/.codex}/skills/svg-video"
