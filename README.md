@@ -122,3 +122,4 @@ Disclose synthetic narration when sharing the result.
 
 ```sh
 ffmpeg -v error -xerror -i ../shadow-demo/reel.mp4 -f null -
+```
