@@ -35,3 +35,4 @@ def narrate(model, cues, out):
             cue["end"] = track.tell() / rate
             span = stamp(cue["start"]) + " --> " + stamp(cue["end"])
             subtitles.append(f"{index}\n{span}\n{cue['text']}\n")
+    (out / "captions.srt").write_text("\n".join(subtitles), encoding="utf8")
