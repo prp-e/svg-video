@@ -12,3 +12,4 @@ function draw(cue, progress, cover) {
     <path d="M75 1100H1005" stroke="${ink}" stroke-width="5"/>
     <circle cx="${432 - 315 * Math.cos(altitude)}" cy="${888 - 315 * Math.sin(altitude)}" r="85" fill="${sun}"/>
     <path d="M${432 - 315 * Math.cos(altitude)} ${888 - 315 * Math.sin(altitude)} L${432 + length} 1100" stroke="${sun}" stroke-width="4" stroke-dasharray="14 12"/>
+    <path d="M432 1100h${length}" stroke="#60817a" stroke-width="22" stroke-linecap="round"/>
