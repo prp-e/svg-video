@@ -44,3 +44,4 @@ def render(project, out, cues):
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=os.getenv("SVG_CHROME"))
         page = browser.new_page(viewport={"width": 1080, "height": 1920})
+        page.route("**/*", lambda route: route.abort())
