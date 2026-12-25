@@ -32,3 +32,4 @@ def narrate(model, cues, out):
             if track.tell() / rate == cue["start"]:
                 raise ValueError(f"Empty narration in cue {index}")
             track.writeframes(bytes(2 * round(rate * cue.get("pause", 0.18))))
+            cue["end"] = track.tell() / rate
