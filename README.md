@@ -34,3 +34,5 @@ python -m playwright install chromium
 mkdir -p "$HOME/.cache/svg-video"
 python -m piper_tts.download_voices --download-dir "$HOME/.cache/svg-video" fa_IR-ganji-medium
 ```
+
+Ganji runs locally after setup and needs both the ONNX file and the matching .onnx.json file beside it.
