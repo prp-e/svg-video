@@ -88,3 +88,4 @@ The demo is intentionally short so that you can check speech, Persian shaping, a
 The browser calls `draw(cue, progress, cover)` and expects a complete inline SVG string for a 1080 × 1920 viewport.
 Progress starts at zero and approaches one within the cue.
 Use `cue.start + progress * (cue.end - cue.start)` for a continuous clock across cuts.
+The cover uses the first cue at midpoint with the cover flag enabled.
