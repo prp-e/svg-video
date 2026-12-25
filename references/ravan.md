@@ -9,3 +9,4 @@ Write numbers and units in spoken form, including dates, fractions, percentages 
 For example, speak ۳٫۵٪ as «سه و نیم درصد» and GPT as «جی پی تی».
 Keep the visual spelling in text and put pronunciation changes only in spoken.
 Start with plain Persian and listen to a Ganji take in context.
+If the reading is wrong, try a natural respelling, then mark the precise vowel or ezafe and compare both takes.
