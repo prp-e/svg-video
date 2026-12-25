@@ -72,3 +72,4 @@ def render(project, out, cues):
                 while t >= cues[i]["end"]:
                     i += 1
                 cue = cues[i]
+                draw(i, (t - cue["start"]) / (cue["end"] - cue["start"]))
