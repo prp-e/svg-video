@@ -39,3 +39,5 @@ Ganji runs locally after setup and needs both the ONNX file and the matching .on
 Review the [Ganji model information](https://huggingface.co/rhasspy/piper-voices/tree/main/fa/fa_IR/ganji/medium) for its usage terms.
 The repository contains no voice weights or personal voice samples.
 Install [Vazirmatn](https://github.com/rastikerdar/vazirmatn) for the example lettering or choose a Persian-capable font for your project.
+
+## Run the shadow study
