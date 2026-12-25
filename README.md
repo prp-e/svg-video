@@ -72,3 +72,4 @@ The demo is intentionally short so that you can check speech, Persian shaping, a
     "spoken": "سرعتِ باد چقدره؟",
     "pause": 0.25
   }
+]
