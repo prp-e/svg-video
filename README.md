@@ -45,3 +45,4 @@ Install [Vazirmatn](https://github.com/rastikerdar/vazirmatn) for the example le
 ```sh
 MODEL="$HOME/.cache/svg-video/fa_IR-ganji-medium.onnx"
 python scripts/render.py examples "$MODEL" ../shadow-demo
+ffprobe -v error -show_entries stream=codec_name,width,height,duration,nb_frames -of compact ../shadow-demo/reel.mp4
