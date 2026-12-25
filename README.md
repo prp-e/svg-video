@@ -81,3 +81,4 @@ The demo is intentionally short so that you can check speech, Persian shaping, a
 | spoken | Optional equivalent wording for Ganji pronunciation |
 | pause | Seconds after speech, default 0.18 |
 | scene | Project-specific drawing identifier |
+| start and end | Seconds calculated by the renderer from actual audio samples |
