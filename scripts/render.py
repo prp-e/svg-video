@@ -76,3 +76,4 @@ def render(project, out, cues):
                 encoder.stdin.write(page.screenshot(type="jpeg", quality=96))
         if encoder.returncode:
             raise RuntimeError("FFmpeg failed")
+        browser.close()
