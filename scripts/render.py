@@ -85,3 +85,4 @@ if __name__ == "__main__":
     parser.add_argument("project", type=Path)
     parser.add_argument("model", type=Path)
     parser.add_argument("output", type=Path)
+    args = parser.parse_args()
