@@ -41,3 +41,4 @@ When music is appropriate, create an original score in the chosen style or use a
 Listen to the complete mix and compare every caption against the measured cue and intended pronunciation.
 Inspect every cut, the opening and closing frames, plus portrait, centered 3:4 and square cover crops.
 Check duration, stream sync, dimensions and decoding with FFprobe and FFmpeg.
+Deliver the MP4, UTF-8 SRT, JPEG cover, synthetic voice disclosure, sources and editable project with SVG samples.
