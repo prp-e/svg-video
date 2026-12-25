@@ -13,3 +13,5 @@ Continue research and script preparation while waiting.
 Choose a style yourself only when the user delegates that choice.
 Carry the decision through palette, type, textures, illustration detail, camera motion and cover.
 The sample's colors and typography are examples only.
+
+## Build the story
