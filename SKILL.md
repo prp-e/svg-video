@@ -37,3 +37,5 @@ Use right-to-left Persian text with a suitable installed font such as Vazirmatn 
 When music is appropriate, create an original score in the chosen style or use authorized user audio and duck it under narration before final verification.
 
 ## Review and deliver
+
+Listen to the complete mix and compare every caption against the measured cue and intended pronunciation.
