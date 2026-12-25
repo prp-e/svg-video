@@ -50,3 +50,5 @@ ffprobe -v error -show_entries stream=codec_name,width,height,duration,nb_frames
 
 Choose a new output directory on every run to protect previous results.
 The demo is intentionally short so that you can check speech, Persian shaping, animation and encoding before producing a full reel.
+
+## Production workflow
