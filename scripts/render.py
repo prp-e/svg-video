@@ -57,3 +57,4 @@ def render(project, out, cues):
         (out / "cover.svg").write_text(cover, encoding="utf8")
         page.screenshot(path=str(out / "cover.jpg"), quality=96)
         for i in range(len(cues)):
+            (out / f"scene-{i+1:02}.svg").write_text(draw(i, 0.5), encoding="utf8")
