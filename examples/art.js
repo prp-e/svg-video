@@ -7,3 +7,4 @@ function draw(cue, progress, cover) {
   const words = cue.text.split(" ")
   const lines = words.length > 5 ? [words.slice(0, 4), words.slice(4)] : [words]
   const captions = lines.map((row, i) => `<text x="540" y="${1320 + i * 112}" font-size="78" text-anchor="middle" direction="rtl" font-weight="bold" font-family="Vazirmatn, sans-serif" fill="${ink}">${escape(row.join(" "))}</text>`).join("")
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
