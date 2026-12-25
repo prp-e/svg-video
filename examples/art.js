@@ -3,3 +3,4 @@ function draw(cue, progress, cover) {
   const altitude = 1.24 - phase * 0.86
   const length = 212 / Math.tan(altitude)
   const paper = "#fff2d6", ink = "#153f42", sun = "#e86535"
+  const escape = text => text.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;")
