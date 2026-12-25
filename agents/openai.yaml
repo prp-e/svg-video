@@ -1,3 +1,4 @@
 interface:
   display_name: "SVG Video"
   short_description: "Animate SVG reels with Persian Ganji narration"
+  default_prompt: "Use $svg-video to create a Persian explainer in my chosen visual style."
