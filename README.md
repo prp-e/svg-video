@@ -102,3 +102,4 @@ Keep captions inside the safe area and wrap long lines by measured width in your
 | reel.mp4 | H.264 video at 30 fps with normalized AAC speech |
 | voice.wav | Ganji performance with cue pauses |
 | timeline.json | Measured cue boundaries in seconds |
+| captions.srt | UTF-8 subtitles matching the visible text |
