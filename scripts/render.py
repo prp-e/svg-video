@@ -34,3 +34,4 @@ def narrate(model, cues, out):
             track.writeframes(bytes(2 * round(rate * cue.get("pause", 0.18))))
             cue["end"] = track.tell() / rate
             span = stamp(cue["start"]) + " --> " + stamp(cue["end"])
+            subtitles.append(f"{index}\n{span}\n{cue['text']}\n")
