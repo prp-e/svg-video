@@ -91,3 +91,4 @@ if __name__ == "__main__":
         parser.error("Provide at least one caption and no empty cues")
     args.output.mkdir(parents=True, exist_ok=False)
     narrate(args.model, cues, args.output)
+    render(args.project, args.output, cues)
