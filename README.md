@@ -84,3 +84,5 @@ The demo is intentionally short so that you can check speech, Persian shaping, a
 | start and end | Seconds calculated by the renderer from actual audio samples |
 
 ### Drawing contract
+
+The browser calls `draw(cue, progress, cover)` and expects a complete inline SVG string for a 1080 × 1920 viewport.
