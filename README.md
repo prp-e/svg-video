@@ -57,3 +57,4 @@ The demo is intentionally short so that you can check speech, Persian shaping, a
 2. Write an opening question and a payoff, then map each intermediate claim to a visible change.
 3. Apply the [integrated Ravan guide](references/ravan.md) and write an ordered JSON array in film.json.
 4. Replace the sample drawing in art.js with artwork for the requested topic and aesthetic.
+5. Run the same command with your project directory in place of examples.
