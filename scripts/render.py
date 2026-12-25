@@ -45,3 +45,4 @@ def render(project, out, cues):
         browser = pw.chromium.launch(executable_path=os.getenv("SVG_CHROME"))
         page = browser.new_page(viewport={"width": 1080, "height": 1920})
         page.route("**/*", lambda route: route.abort())
+        page.set_content('<body style="margin:0"></body>')
