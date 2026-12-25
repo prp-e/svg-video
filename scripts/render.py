@@ -90,3 +90,4 @@ if __name__ == "__main__":
     if not cues or any(not c["text"].strip() for c in cues):
         parser.error("Provide at least one caption and no empty cues")
     args.output.mkdir(parents=True, exist_ok=False)
+    narrate(args.model, cues, args.output)
