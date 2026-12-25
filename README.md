@@ -91,3 +91,4 @@ Use `cue.start + progress * (cue.end - cue.start)` for a continuous clock across
 The cover uses the first cue at midpoint with the cover flag enabled.
 Return a dedicated composition for that flag when the first shot would crop poorly.
 Use deterministic geometry so the same inputs reproduce the same picture.
+Escape user text before adding it to SVG and run only project JavaScript you trust.
