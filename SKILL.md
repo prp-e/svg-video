@@ -42,3 +42,4 @@ Listen to the complete mix and compare every caption against the measured cue an
 Inspect every cut, the opening and closing frames, plus portrait, centered 3:4 and square cover crops.
 Check duration, stream sync, dimensions and decoding with FFprobe and FFmpeg.
 Deliver the MP4, UTF-8 SRT, JPEG cover, synthetic voice disclosure, sources and editable project with SVG samples.
+For social reels also deliver instagram.txt with a fresh hook, one specific detail, a response question and three to five relevant hashtags.
