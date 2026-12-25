@@ -21,3 +21,4 @@ def narrate(model, cues, out):
     if config.get("dataset") != "ganji":
         raise ValueError("Expected the Ganji ONNX model and its matching configuration")
     voice = PiperVoice.load(str(model))
+    rate = voice.config.sample_rate
