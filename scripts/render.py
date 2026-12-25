@@ -54,3 +54,4 @@ def render(project, out, cues):
             return svg
 
         cover = draw(0, 0.5, True)
+        (out / "cover.svg").write_text(cover, encoding="utf8")
