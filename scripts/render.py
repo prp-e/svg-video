@@ -67,3 +67,4 @@ def render(project, out, cues):
         ]
         with subprocess.Popen(command, stdin=subprocess.PIPE) as encoder:
             i = 0
+            for f in range(frames):
