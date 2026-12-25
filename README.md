@@ -108,3 +108,4 @@ Keep captions inside the safe area and wrap long lines by measured width in your
 
 The renderer produces speech-only audio by default.
 The skill handles editorial work such as fact checking, custom drawing, optional scoring, social copy and final review.
+Keep film.json and art.js alongside the rendered samples to preserve animation logic.
