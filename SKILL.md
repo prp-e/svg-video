@@ -11,3 +11,4 @@ Use the user's explicit style, supplied artwork or reference as the art directio
 If it is missing, ask one focused question about the look before designing frames and offer distinct options such as botanical engraving, bold geometric posters or technical cutaways.
 Continue research and script preparation while waiting.
 Choose a style yourself only when the user delegates that choice.
+Carry the decision through palette, type, textures, illustration detail, camera motion and cover.
