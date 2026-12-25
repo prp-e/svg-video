@@ -13,3 +13,5 @@ mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
 git clone https://github.com/prp-e/svg-video.git "${CODEX_HOME:-$HOME/.codex}/skills/svg-video"
 cd "${CODEX_HOME:-$HOME/.codex}/skills/svg-video"
 ```
+
+Example request
