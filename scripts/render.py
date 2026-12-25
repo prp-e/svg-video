@@ -49,3 +49,4 @@ def render(project, out, cues):
         page.add_script_tag(content=(project / "art.js").read_text(encoding="utf8"))
 
         def draw(i, progress, cover=False):
+            svg = page.evaluate("args => draw(...args)", [cues[i], progress, cover])
