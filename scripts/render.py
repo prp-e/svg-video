@@ -77,3 +77,4 @@ def render(project, out, cues):
         if encoder.returncode:
             raise RuntimeError("FFmpeg failed")
         browser.close()
+    subprocess.run(["ffmpeg", "-v", "error", "-xerror", "-i", str(out / "reel.mp4"), "-f", "null", "-"], check=True)
