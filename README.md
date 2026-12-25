@@ -96,3 +96,5 @@ The renderer blocks browser network requests and expects self-contained drawings
 Keep captions inside the safe area and wrap long lines by measured width in your own layout.
 
 ### Output files
+
+| Path | Contents |
