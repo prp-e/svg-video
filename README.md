@@ -61,3 +61,5 @@ The demo is intentionally short so that you can check speech, Persian shaping, a
 6. Listen through voice.wav and use timeline.json to find the cues that need revision.
 7. Render a new version after changing words, timing or geometry.
 8. Check the finished MP4 on a phone and keep the source files with the export.
+
+### Cue format
