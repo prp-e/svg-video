@@ -114,3 +114,4 @@ Disclose synthetic narration when sharing the result.
 ## Troubleshooting
 
 - For a missing Chromium executable, rerun the browser installation or set SVG_CHROME to a compatible local executable.
+- For missing Persian glyphs, install the chosen font where Chromium can see it and restart the renderer.
