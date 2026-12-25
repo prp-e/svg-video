@@ -26,3 +26,4 @@ def narrate(model, cues, out):
     with wave.open(str(out / "voice.wav"), "wb") as track:
         track.setparams((1, 2, rate, 0, "NONE", "NONE"))
         for index, cue in enumerate(cues, 1):
+            cue["start"] = track.tell() / rate
