@@ -31,3 +31,4 @@ python3.12 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m playwright install chromium
+mkdir -p "$HOME/.cache/svg-video"
