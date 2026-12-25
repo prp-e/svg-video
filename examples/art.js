@@ -16,3 +16,4 @@ function draw(cue, progress, cover) {
     <rect x="416" y="888" width="32" height="220" rx="8" fill="${ink}"/>
     ${captions}
   </svg>`
+}
