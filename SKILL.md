@@ -10,3 +10,4 @@ description: Create or revise animated SVG explainers and social reels with user
 Use the user's explicit style, supplied artwork or reference as the art direction for this production.
 If it is missing, ask one focused question about the look before designing frames and offer distinct options such as botanical engraving, bold geometric posters or technical cutaways.
 Continue research and script preparation while waiting.
+Choose a style yourself only when the user delegates that choice.
