@@ -17,3 +17,4 @@ The sample's colors and typography are examples only.
 ## Build the story
 
 Read the supplied material and verify substantive factual claims against primary sources.
+Save claim links in project notes and distinguish illustrative data from measured results.
