@@ -6,3 +6,5 @@ description: Create or revise animated SVG explainers and social reels with user
 # SVG Video
 
 ## Agree on a visual direction
+
+Use the user's explicit style, supplied artwork or reference as the art direction for this production.
