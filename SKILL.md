@@ -29,3 +29,4 @@ Keep one caption per breath group and plan a specific visual action for each.
 
 Use local Ganji for narration unless the user supplies recorded audio or requests silence.
 If Ganji is unavailable, complete independent work and identify the missing dependency without substituting a voice.
+Measure synthesized speech and revise the wording or pauses to meet the requested duration without speeding up the recording.
