@@ -70,3 +70,4 @@ The demo is intentionally short so that you can check speech, Persian shaping, a
     "scene": "wind",
     "text": "سرعت باد چقدره؟",
     "spoken": "سرعتِ باد چقدره؟",
+    "pause": 0.25
