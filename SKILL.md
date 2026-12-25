@@ -22,3 +22,4 @@ Default to a 75–90 second vertical Persian reel unless the brief sets another 
 Open with a spoken and captioned hook on frame zero, test a concrete example and end with a consequence that answers the hook.
 Match the author's tone and include a follow invitation only when appropriate to the brief.
 Read [Ravan](references/ravan.md) before writing speech.
+Create a fresh job outside the installed skill using the [production guide](README.md#production-workflow).
