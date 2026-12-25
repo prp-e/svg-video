@@ -10,3 +10,4 @@ For example, speak ۳٫۵٪ as «سه و نیم درصد» and GPT as «جی پ�
 Keep the visual spelling in text and put pronunciation changes only in spoken.
 Start with plain Persian and listen to a Ganji take in context.
 If the reading is wrong, try a natural respelling, then mark the precise vowel or ezafe and compare both takes.
+Check contrasts such as گُل and گِل, دَور and دور, پُر and پَر, and مُهر and مِهر.
