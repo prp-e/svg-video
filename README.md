@@ -59,3 +59,4 @@ The demo is intentionally short so that you can check speech, Persian shaping, a
 4. Replace the sample drawing in art.js with artwork for the requested topic and aesthetic.
 5. Run the same command with your project directory in place of examples.
 6. Listen through voice.wav and use timeline.json to find the cues that need revision.
+7. Render a new version after changing words, timing or geometry.
