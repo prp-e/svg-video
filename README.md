@@ -30,3 +30,4 @@ The following commands assume a POSIX shell in the cloned repository.
 python3.12 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt
+python -m playwright install chromium
