@@ -52,3 +52,5 @@ Choose a new output directory on every run to protect previous results.
 The demo is intentionally short so that you can check speech, Persian shaping, animation and encoding before producing a full reel.
 
 ## Production workflow
+
+1. Copy examples into a fresh project directory and choose a topic, audience, duration, mood, palette, font and motion style.
