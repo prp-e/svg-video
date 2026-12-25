@@ -12,3 +12,4 @@ Start with plain Persian and listen to a Ganji take in context.
 If the reading is wrong, try a natural respelling, then mark the precise vowel or ezafe and compare both takes.
 Check contrasts such as گُل and گِل, دَور and دور, پُر and پَر, and مُهر and مِهر.
 For a phrase like «سرعت باد» try «سرعتِ باد» if the link is missing.
+Check proper names, question intonation, consonant endings and unintended repetitions on headphones.
