@@ -3,3 +3,4 @@
 Write Iranian Persian for the ear and keep the speech input free of markup, emoji, links and hashtags.
 Use conversational forms such as «می‌شه» and «رو» for casual reels, clear standard Persian for professional narration and a warmer explanatory register for dialogue.
 Prefer one thought per breath and start with roughly eight to sixteen words when the rhythm allows.
+Use ordinary spelling and Persian ی and ک, preserving natural half-spaces.
