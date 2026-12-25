@@ -7,3 +7,4 @@ Use ordinary spelling and Persian ی and ک, preserving natural half-spaces.
 Read the line aloud before splitting it and avoid breaking an ezafe phrase across cues.
 Write numbers and units in spoken form, including dates, fractions, percentages and currencies.
 For example, speak ۳٫۵٪ as «سه و نیم درصد» and GPT as «جی پی تی».
+Keep the visual spelling in text and put pronunciation changes only in spoken.
