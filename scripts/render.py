@@ -69,3 +69,4 @@ def render(project, out, cues):
             i = 0
             for f in range(frames):
                 t = f / 30
+                while t >= cues[i]["end"]:
