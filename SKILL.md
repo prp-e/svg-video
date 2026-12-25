@@ -12,3 +12,4 @@ If it is missing, ask one focused question about the look before designing frame
 Continue research and script preparation while waiting.
 Choose a style yourself only when the user delegates that choice.
 Carry the decision through palette, type, textures, illustration detail, camera motion and cover.
+The sample's colors and typography are examples only.
