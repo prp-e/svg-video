@@ -6,3 +6,4 @@ function draw(cue, progress, cover) {
   const escape = text => text.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;")
   const words = cue.text.split(" ")
   const lines = words.length > 5 ? [words.slice(0, 4), words.slice(4)] : [words]
+  const captions = lines.map((row, i) => `<text x="540" y="${1320 + i * 112}" font-size="78" text-anchor="middle" direction="rtl" font-weight="bold" font-family="Vazirmatn, sans-serif" fill="${ink}">${escape(row.join(" "))}</text>`).join("")
