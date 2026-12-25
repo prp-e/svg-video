@@ -10,3 +10,4 @@ function draw(cue, progress, cover) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
     <rect width="1080" height="1920" fill="${paper}"/>
     <path d="M75 1100H1005" stroke="${ink}" stroke-width="5"/>
+    <circle cx="${432 - 315 * Math.cos(altitude)}" cy="${888 - 315 * Math.sin(altitude)}" r="85" fill="${sun}"/>
