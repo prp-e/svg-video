@@ -31,3 +31,4 @@ def narrate(model, cues, out):
                 track.writeframes(chunk.audio_int16_bytes)
             if track.tell() / rate == cue["start"]:
                 raise ValueError(f"Empty narration in cue {index}")
+            track.writeframes(bytes(2 * round(rate * cue.get("pause", 0.18))))
