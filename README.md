@@ -90,3 +90,4 @@ Progress starts at zero and approaches one within the cue.
 Use `cue.start + progress * (cue.end - cue.start)` for a continuous clock across cuts.
 The cover uses the first cue at midpoint with the cover flag enabled.
 Return a dedicated composition for that flag when the first shot would crop poorly.
+Use deterministic geometry so the same inputs reproduce the same picture.
