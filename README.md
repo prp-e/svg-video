@@ -121,3 +121,4 @@ Disclose synthetic narration when sharing the result.
 - For a silent or damaged export, inspect both streams with FFprobe and run the decode check below.
 
 ```sh
+ffmpeg -v error -xerror -i ../shadow-demo/reel.mp4 -f null -
