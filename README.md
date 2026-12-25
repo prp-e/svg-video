@@ -67,3 +67,4 @@ The demo is intentionally short so that you can check speech, Persian shaping, a
 ```json
 [
   {
+    "scene": "wind",
