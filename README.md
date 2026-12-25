@@ -105,3 +105,5 @@ Keep captions inside the safe area and wrap long lines by measured width in your
 | captions.srt | UTF-8 subtitles matching the visible text |
 | cover.svg and cover.jpg | Editable and shareable portrait cover |
 | scene-*.svg | Midpoint vector sample for each cue |
+
+The renderer produces speech-only audio by default.
