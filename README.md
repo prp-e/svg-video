@@ -9,3 +9,4 @@ The included shadow study uses a warm paper palette to demonstrate how the posit
 Copy the repository into your skills directory and start a fresh session.
 
 ```sh
+mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
