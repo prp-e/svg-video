@@ -5,3 +5,5 @@ The user chooses the look for each production.
 The included shadow study uses a warm paper palette to demonstrate how the position of the sun controls the length of a shadow.
 
 ## Try it in Codex
+
+Copy the repository into your skills directory and start a fresh session.
