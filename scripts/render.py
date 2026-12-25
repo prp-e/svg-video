@@ -55,3 +55,4 @@ def render(project, out, cues):
 
         cover = draw(0, 0.5, True)
         (out / "cover.svg").write_text(cover, encoding="utf8")
+        page.screenshot(path=str(out / "cover.jpg"), quality=96)
