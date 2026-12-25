@@ -20,3 +20,5 @@ Example request
 
 If you omit the aesthetic, the skill asks for your direction before creating artwork.
 You can also explicitly delegate the choice to the assistant.
+
+## Install the renderer
