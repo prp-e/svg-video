@@ -19,3 +19,4 @@ def stamp(seconds):
 def narrate(model, cues, out):
     config = json.loads(Path(str(model) + ".json").read_text())
     if config.get("dataset") != "ganji":
+        raise ValueError("Expected the Ganji ONNX model and its matching configuration")
