@@ -1,2 +1,3 @@
 """Render a trusted local SVG project with Ganji narration."""
 import argparse
+import json
