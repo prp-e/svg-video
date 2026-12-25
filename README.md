@@ -44,3 +44,4 @@ Install [Vazirmatn](https://github.com/rastikerdar/vazirmatn) for the example le
 
 ```sh
 MODEL="$HOME/.cache/svg-video/fa_IR-ganji-medium.onnx"
+python scripts/render.py examples "$MODEL" ../shadow-demo
