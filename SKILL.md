@@ -26,3 +26,5 @@ Create a fresh job outside the installed skill using the [production guide](READ
 Keep one caption per breath group and plan a specific visual action for each.
 
 ## Produce the film
+
+Use local Ganji for narration unless the user supplies recorded audio or requests silence.
