@@ -27,3 +27,4 @@ Use Python 3.12 with FFmpeg and FFprobe on your PATH, including the libx264 and 
 The following commands assume a POSIX shell in the cloned repository.
 
 ```sh
+python3.12 -m venv .venv
