@@ -24,3 +24,4 @@ def narrate(model, cues, out):
     rate = voice.config.sample_rate
     subtitles = []
     with wave.open(str(out / "voice.wav"), "wb") as track:
+        track.setparams((1, 2, rate, 0, "NONE", "NONE"))
