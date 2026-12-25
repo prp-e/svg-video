@@ -94,3 +94,5 @@ Use deterministic geometry so the same inputs reproduce the same picture.
 Escape user text before adding it to SVG and run only project JavaScript you trust.
 The renderer blocks browser network requests and expects self-contained drawings.
 Keep captions inside the safe area and wrap long lines by measured width in your own layout.
+
+### Output files
