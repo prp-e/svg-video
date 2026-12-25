@@ -46,3 +46,4 @@ def render(project, out, cues):
         page = browser.new_page(viewport={"width": 1080, "height": 1920})
         page.route("**/*", lambda route: route.abort())
         page.set_content('<body style="margin:0"></body>')
+        page.add_script_tag(content=(project / "art.js").read_text(encoding="utf8"))
