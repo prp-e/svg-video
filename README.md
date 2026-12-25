@@ -117,3 +117,4 @@ Disclose synthetic narration when sharing the result.
 - For missing Persian glyphs, install the chosen font where Chromium can see it and restart the renderer.
 - For a mismatched model, check that the dataset is ganji and the configuration filename ends in .onnx.json.
 - For a duration mismatch, shorten or expand the script and rerender using the measured timeline.
+- For an incorrect vowel, compare two speech inputs for the affected line while keeping the display text unchanged.
