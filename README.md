@@ -98,3 +98,4 @@ Keep captions inside the safe area and wrap long lines by measured width in your
 ### Output files
 
 | Path | Contents |
+| --- | --- |
