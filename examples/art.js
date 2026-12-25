@@ -15,3 +15,4 @@ function draw(cue, progress, cover) {
     <path d="M432 1100h${length}" stroke="#60817a" stroke-width="22" stroke-linecap="round"/>
     <rect x="416" y="888" width="32" height="220" rx="8" fill="${ink}"/>
     ${captions}
+  </svg>`
