@@ -36,3 +36,4 @@ def narrate(model, cues, out):
             span = stamp(cue["start"]) + " --> " + stamp(cue["end"])
             subtitles.append(f"{index}\n{span}\n{cue['text']}\n")
     (out / "captions.srt").write_text("\n".join(subtitles), encoding="utf8")
+    (out / "timeline.json").write_text(json.dumps(cues, ensure_ascii=False, indent=2), encoding="utf8")
