@@ -8,3 +8,4 @@ import wave
 from pathlib import Path
 
 from piper_tts import PiperVoice
+from playwright.sync_api import sync_playwright
