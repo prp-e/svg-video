@@ -25,3 +25,5 @@ You can also explicitly delegate the choice to the assistant.
 
 Use Python 3.12 with FFmpeg and FFprobe on your PATH, including the libx264 and AAC encoders.
 The following commands assume a POSIX shell in the cloned repository.
+
+```sh
