@@ -39,3 +39,4 @@ When music is appropriate, create an original score in the chosen style or use a
 ## Review and deliver
 
 Listen to the complete mix and compare every caption against the measured cue and intended pronunciation.
+Inspect every cut, the opening and closing frames, plus portrait, centered 3:4 and square cover crops.
