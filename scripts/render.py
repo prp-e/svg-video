@@ -30,3 +30,4 @@ def narrate(model, cues, out):
             for chunk in voice.synthesize(cue.get("spoken", cue["text"])):
                 track.writeframes(chunk.audio_int16_bytes)
             if track.tell() / rate == cue["start"]:
+                raise ValueError(f"Empty narration in cue {index}")
