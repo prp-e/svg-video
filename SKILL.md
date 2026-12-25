@@ -34,3 +34,4 @@ Author original SVG geometry for every scene and animate the mechanism being exp
 Use the renderer in scripts/render.py with a custom project containing film.json and art.js.
 Avoid raster artwork, image generation and remote resources inside SVG.
 Use right-to-left Persian text with a suitable installed font such as Vazirmatn and check joining, punctuation, line breaks and safe margins.
+When music is appropriate, create an original score in the chosen style or use authorized user audio and duck it under narration before final verification.
