@@ -66,3 +66,4 @@ def render(project, out, cues):
             "-crf", "17", "-c:a", "aac", "-movflags", "+faststart", str(out / "reel.mp4")
         ]
         with subprocess.Popen(command, stdin=subprocess.PIPE) as encoder:
+            i = 0
