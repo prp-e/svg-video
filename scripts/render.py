@@ -43,3 +43,4 @@ def render(project, out, cues):
     frames = math.ceil(cues[-1]["end"] * 30)
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=os.getenv("SVG_CHROME"))
+        page = browser.new_page(viewport={"width": 1080, "height": 1920})
