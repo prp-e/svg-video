@@ -23,3 +23,4 @@ def narrate(model, cues, out):
     voice = PiperVoice.load(str(model))
     rate = voice.config.sample_rate
     subtitles = []
+    with wave.open(str(out / "voice.wav"), "wb") as track:
