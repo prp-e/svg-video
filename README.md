@@ -3,3 +3,5 @@
 Create a Persian explainer from a short brief, a source article or a script using editable SVG animation and local Ganji speech.
 The user chooses the look for each production.
 The included shadow study uses a warm paper palette to demonstrate how the position of the sun controls the length of a shadow.
+
+## Try it in Codex
