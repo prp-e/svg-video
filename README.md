@@ -22,3 +22,5 @@ If you omit the aesthetic, the skill asks for your direction before creating art
 You can also explicitly delegate the choice to the assistant.
 
 ## Install the renderer
+
+Use Python 3.12 with FFmpeg and FFprobe on your PATH, including the libx264 and AAC encoders.
