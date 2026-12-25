@@ -54,3 +54,4 @@ The demo is intentionally short so that you can check speech, Persian shaping, a
 ## Production workflow
 
 1. Copy examples into a fresh project directory and choose a topic, audience, duration, mood, palette, font and motion style.
+2. Write an opening question and a payoff, then map each intermediate claim to a visible change.
