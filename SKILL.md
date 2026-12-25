@@ -28,3 +28,4 @@ Keep one caption per breath group and plan a specific visual action for each.
 ## Produce the film
 
 Use local Ganji for narration unless the user supplies recorded audio or requests silence.
+If Ganji is unavailable, complete independent work and identify the missing dependency without substituting a voice.
