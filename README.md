@@ -80,3 +80,4 @@ The demo is intentionally short so that you can check speech, Persian shaping, a
 | text | Required caption and default spoken line |
 | spoken | Optional equivalent wording for Ganji pronunciation |
 | pause | Seconds after speech, default 0.18 |
+| scene | Project-specific drawing identifier |
