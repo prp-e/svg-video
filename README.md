@@ -43,3 +43,4 @@ Install [Vazirmatn](https://github.com/rastikerdar/vazirmatn) for the example le
 ## Run the shadow study
 
 ```sh
+MODEL="$HOME/.cache/svg-video/fa_IR-ganji-medium.onnx"
