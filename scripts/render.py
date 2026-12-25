@@ -29,3 +29,4 @@ def narrate(model, cues, out):
             cue["start"] = track.tell() / rate
             for chunk in voice.synthesize(cue.get("spoken", cue["text"])):
                 track.writeframes(chunk.audio_int16_bytes)
+            if track.tell() / rate == cue["start"]:
