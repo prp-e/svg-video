@@ -28,3 +28,4 @@ The following commands assume a POSIX shell in the cloned repository.
 
 ```sh
 python3.12 -m venv .venv
+. .venv/bin/activate
