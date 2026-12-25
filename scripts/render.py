@@ -75,3 +75,4 @@ def render(project, out, cues):
                 draw(i, (t - cue["start"]) / (cue["end"] - cue["start"]))
                 encoder.stdin.write(page.screenshot(type="jpeg", quality=96))
         if encoder.returncode:
+            raise RuntimeError("FFmpeg failed")
