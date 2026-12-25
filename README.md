@@ -32,3 +32,4 @@ python3.12 -m venv .venv
 python -m pip install -r requirements.txt
 python -m playwright install chromium
 mkdir -p "$HOME/.cache/svg-video"
+python -m piper_tts.download_voices --download-dir "$HOME/.cache/svg-video" fa_IR-ganji-medium
