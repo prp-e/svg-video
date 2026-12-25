@@ -87,3 +87,4 @@ if __name__ == "__main__":
     parser.add_argument("output", type=Path)
     args = parser.parse_args()
     cues = json.loads((args.project / "film.json").read_text(encoding="utf8"))
+    if not cues or any(not c["text"].strip() for c in cues):
