@@ -44,3 +44,4 @@ Check duration, stream sync, dimensions and decoding with FFprobe and FFmpeg.
 Deliver the MP4, UTF-8 SRT, JPEG cover, synthetic voice disclosure, sources and editable project with SVG samples.
 For social reels also deliver instagram.txt with a fresh hook, one specific detail, a response question and three to five relevant hashtags.
 Save ten to fifteen distinct alternative hashtags in hashtags.txt and show both texts in separate plain-text blocks.
+Preserve existing exports and publish only when explicitly asked.
