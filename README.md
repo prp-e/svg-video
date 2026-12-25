@@ -112,3 +112,5 @@ Keep film.json and art.js alongside the rendered samples to preserve animation l
 Disclose synthetic narration when sharing the result.
 
 ## Troubleshooting
+
+- For a missing Chromium executable, rerun the browser installation or set SVG_CHROME to a compatible local executable.
