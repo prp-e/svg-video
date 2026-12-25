@@ -62,3 +62,4 @@ def render(project, out, cues):
             "ffmpeg", "-v", "error", "-f", "image2pipe", "-framerate", "30",
             "-vcodec", "mjpeg", "-i", "-", "-i", str(out / "voice.wav"),
             "-af", "loudnorm=I=-14:TP=-1.5:LRA=8,aresample=48000,apad",
+            "-t", str(frames / 30), "-c:v", "libx264", "-pix_fmt", "yuv420p",
