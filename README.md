@@ -41,3 +41,5 @@ The repository contains no voice weights or personal voice samples.
 Install [Vazirmatn](https://github.com/rastikerdar/vazirmatn) for the example lettering or choose a Persian-capable font for your project.
 
 ## Run the shadow study
+
+```sh
