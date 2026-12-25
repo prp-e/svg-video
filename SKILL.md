@@ -18,3 +18,4 @@ The sample's colors and typography are examples only.
 
 Read the supplied material and verify substantive factual claims against primary sources.
 Save claim links in project notes and distinguish illustrative data from measured results.
+Default to a 75–90 second vertical Persian reel unless the brief sets another length or format.
