@@ -40,3 +40,4 @@ def narrate(model, cues, out):
 
 
 def render(project, out, cues):
+    frames = math.ceil(cues[-1]["end"] * 30)
