@@ -14,3 +14,6 @@ from playwright.sync_api import sync_playwright
 def stamp(seconds):
     minutes, ms = divmod(round(seconds * 1000), 60000)
     return f"{minutes//60:02}:{minutes%60:02}:{ms//1000:02},{ms%1000:03}"
+
+
+def narrate(model, cues, out):
