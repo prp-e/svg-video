@@ -73,3 +73,4 @@ def render(project, out, cues):
                     i += 1
                 cue = cues[i]
                 draw(i, (t - cue["start"]) / (cue["end"] - cue["start"]))
+                encoder.stdin.write(page.screenshot(type="jpeg", quality=96))
