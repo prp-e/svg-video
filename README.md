@@ -17,3 +17,5 @@ cd "${CODEX_HOME:-$HOME/.codex}/skills/svg-video"
 Example request
 
 > Use $svg-video to explain how a sundial works in 30 seconds with Persian Ganji narration, botanical ink drawings, cream paper, slow camera moves and a matching Instagram cover.
+
+If you omit the aesthetic, the skill asks for your direction before creating artwork.
